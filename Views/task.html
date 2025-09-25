@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+       background-image: url('https://images.pexels.com/photos/5077039/pexels-photo-5077039.jpeg');
+        background-size: cover;
+    height: 100vh;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    }    
+.header{
+    width: 100vw;
+    background-color: black;
+}
+ul{
+    gap:20px;
+    padding:9px;
+    display: flex;
+}
+ul li{
+    padding:8px;
+    list-style: none;
+}
+li a{
+    transition: all 0.7s;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+}
+li:hover{
+    background-color:#003838;
+}
+
+.content{
+    width: 100vw;
+    flex-direction: column;
+     display: flex;
+    align-items: center;
+}
+
+.card form{
+    color: #fff;
+    padding: 20px;
+    width: 500px;
+    height: 300px;
+    border-left:21px solid #4caf50;
+    margin-top: 30px;
+    background-color: #fff;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 0px 10px 60px rgba(0,0,0,0.5);
+    flex-direction: column;
+}
+
+input{
+    padding:10px;
+}
+
+textarea{
+    border-radius: 12px;
+}
+button{
+    background-color: #003838;
+    padding: 9px;
+    border: radius 17px;;
+    color: #fff;
+}
+</style>
+</head>
+<body>
+    <div class="header">
+        <ul>
+            <li class="task">
+             <a href="task-first">Task List</a>
+            </li>
+            
+            <li class="task">
+             <a href="task-first">Add Task</a>
+            </li>
+            
+            <li class="task">
+             <a href="task-first">Update Task</a>
+            </li>
+           
+            
+            <li class="task">
+             <a href="task-first">Delete Task</a>
+            </li>
+        </ul>
+    </div>
+      
+    <div class="content">
+      <div class="card">
+        <form action="">
+            <br><input type="text" placeholder="Enter Your task" name="favourite">
+            <br><textarea name="subject" id="" rows="10" cols="40"></textarea>
+             <br><button>Add New Task</button>
+        </form>
+      </div>
+    </div>
+ 
+</body>
+</html>

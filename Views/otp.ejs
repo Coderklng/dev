@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+.main-data-transmit{
+    width:100vw;
+    height:100vh;
+    display: flex;
+}
+
+.form-header-page-first{
+    width: 800px;
+    height: 100%;
+    flex-direction: column;
+    display: flex;
+}
+
+.boxer{
+    width: 100%;
+    padding:20px;
+    display: flex;
+    gap:12px;
+    align-items: center;
+    display: flex;
+}
+
+.boxer img{
+    width: 50px;
+    height: 50px;
+}
+
+.heading-text{
+    font-size:20px;
+    font-weight:200;
+}
+
+form{
+width: 100%;
+
+    padding: 30px;
+}
+.welcome-back{
+    text-align: start;
+}
+input{
+width:60%;
+ padding: 9px 9px;
+    margin: 12px;
+}
+
+button{
+margin-top:5px;
+border-radius:6px;
+width: 60%;
+margin-left:12px;
+background-color: blueviolet;
+color:#fff;
+padding:8px;
+}
+
+.form-footer-page-second{
+    width:800px;
+    height:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color:#111;
+}
+
+.full-images{
+    background-color:#fff;
+    position: absolute;
+    width:400px;
+    height: 300px;
+     border-radius:50%;
+}
+
+.full-images img{
+    width: 100%;
+    filter: drop-shadow(0px 18px 90px black);
+    border-radius:50%;
+    height: 100%;
+}
+.good{
+    width:100%;
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    justify-content: center;
+}
+.card-google-signup{
+ display: flex;
+ padding:6px;
+ margin:15px 12px;
+ flex-direction: column;
+}
+.logo-google{
+    width:40%;
+    display: flex;
+    align-items: center;
+    padding:5px;
+    align-items: center;
+    border-radius: 12px;
+    background-color:#fafafa;
+    opacity: 0.9;
+}
+
+.logo-google h3{
+    font-weight: 300;
+    font-size:15px;
+}
+</style>
+</head>
+<body>
+    <div class="main-data-transmit">
+        <div class="form-header-page-first">
+           <div class="boxer">
+             <img src="https://img.freepik.com/premium-vector/cube-logo-design-abstract-cube-logo-design_219523-223.jpg" class="logo" alt="">
+              <h2 class="heading-text">The Cube Factory</h2>
+              </div>
+              <div class="good" style="text-align: start;">
+                <div class="hire-job" style="text-align: start;">
+                    <h2 class="welcome-back">
+                        Welcome back
+                    </h2>
+                    <span class="data">
+                        Please Enter your data
+                    </span>
+                    </div>
+                    <form action="/verify" method="post" class="set-data">
+                        <label for="email">Email </label>
+                        <br><input type="email" name="otp" placeholder="">
+                       
+                        <button style="margin-top:20px;">Forgot Password</button>    
+                    </form>
+           </div>
+        </div>
+        <div class="form-footer-page-second">
+           <div class="full-images">
+               <img src="https://www.bing.com/th/id/OIP.S_MENhp3NE7F1xVHWrvMsQAAAA?w=209&h=211&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2" alt="">
+           </div>
+        </div>
+    </div>
+</body>
+</html>
